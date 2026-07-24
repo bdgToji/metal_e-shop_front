@@ -1,0 +1,46 @@
+.card-image{
+    width: 200px;
+    height: auto;
+    object-fit: fill;
+    object-position: center;
+    display: block;
+    padding: 5px;
+    border: 2px solid rgb(199, 173, 184);
+}
+
+.card-slot{
+    width: 220px;
+    height: 400px;
+    border: 3px solid rgb(255, 0, 51);
+    margin: 10px;
+    padding: 10px;
+    background-image: linear-gradient(to top, rgb(0, 0, 0), rgba(40, 38, 45, 1));
+    
+    display: grid;
+    align-items: center;
+    justify-content: center;
+
+    object-fit: scale-down;
+
+    box-shadow: 0px 0px 7px rgb(255, 0, 64);
+}
+
+.card-body{
+    color: aliceblue;
+}
+
+.container{
+    display: flex;
+    column-gap: 50px;
+    align-items:flex-end;
+    background-color: black;
+    margin-top: 5vh;
+}
+
+.white-font{
+    color: whitesmoke;
+}
+
+.main-page{
+    display: flex;
+}
